@@ -1,6 +1,6 @@
 val Http4sVersion = "0.23.39"
 val CirceVersion = "0.14.17"
-val MunitVersion = "1.3.6"
+val MunitVersion = "1.3.7"
 val LogbackVersion = "1.6.9"
 val MunitCatsEffectVersion = "2.2.1"
 
